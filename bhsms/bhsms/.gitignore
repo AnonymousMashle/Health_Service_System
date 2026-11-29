@@ -1,0 +1,21 @@
+# Each groupmate's own database settings (port, password)
+config/local.php
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+
+# Exports and backups
+*.zip
+*.csv
+*.bak
+
+# Uploaded resident photos and documents (personal data, never commit)
+uploads/residents/*
+uploads/documents/*
+!uploads/residents/.gitkeep
+!uploads/documents/.gitkeep
